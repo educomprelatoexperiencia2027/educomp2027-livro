@@ -1,8 +1,11 @@
-
+---
+layout: page
+title: "Relato de Experiência — EduComp 2027"
+---
 
 ## 📖 Acesso ao livro
 
-## 📖 Acesso ao livro
+
 
 O livro resultante deste projeto está disponível gratuitamente para
 consulta. Para atender às exigências do processo de avaliação do
