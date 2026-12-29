@@ -1,7 +1,3 @@
----
-layout: page
-title: "Relato de Experiência — EduComp 2027"
----
 
 ## 📖 Acesso ao livro
 
