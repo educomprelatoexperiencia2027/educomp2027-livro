@@ -12,7 +12,15 @@ EduComp 2027, os dados de identificação dos autores foram anonimizados.
 **[📥 Baixar o livro completo em PDF](https://github.com/educomprelatoexperiencia2027/educomp2027-livro/releases/download/v1.0/livro_anonimizado.pdf)**
 
 ---
+## Aplicação prática das diretrizes
 
+Conheça as nove diretrizes adotadas na elaboração dos
+capítulos do livro, acompanhadas de evidências concretas
+e orientações para replicação da experiência.
+
+[Consultar as nove diretrizes e suas evidências](./diretrizes/)
+
+---
 ## Sobre o projeto
 
 Este trabalho apresenta o relato de experiência de um projeto
