@@ -21,6 +21,19 @@ e orientações para replicação da experiência.
 [Consultar as nove diretrizes e suas evidências](./diretrizes/)
 
 ---
+
+## Kit de replicação para professores
+
+Com o objetivo de apoiar a replicação da experiência em
+outros contextos educacionais, disponibilizamos um conjunto
+de instrumentos editáveis para o planejamento, acompanhamento,
+revisão e avaliação de projetos de produção colaborativa
+de materiais didáticos.
+
+[Consultar o kit de replicação e baixar os instrumentos](./kit-replicacao/)
+
+---
+
 ## Sobre o projeto
 
 Este trabalho apresenta o relato de experiência de um projeto
